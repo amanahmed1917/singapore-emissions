@@ -5,7 +5,7 @@
 ![Singapore's economy grew 6.7 times between 1990 and 2022, while its CO2 emissions rose only 10%.](figures/fig2_decoupling.png)
 
 - 📄 Report: https://amanahmed1917.github.io/singapore-emissions/report.html
-- 📊 Slides: https://amanahmed1917.github.io/singapore-emissions/slides.html · PDF: `slides.pdf` in this repository (added once exported)
+- 📊 Slides: https://amanahmed1917.github.io/singapore-emissions/slides.html · PDF: [slides.pdf](slides.pdf)
 
 ## Question
 
