@@ -1,0 +1,10 @@
+/* Slate & Teal */
+.reveal { color: #1f2937; font-size: 30px; }
+.reveal h1, .reveal h2 { color: #1f2937; font-weight: 700; text-transform: none; }
+.reveal h2 { font-size: 1.25em; line-height: 1.2; }
+.reveal a { color: #0f766e; }
+.reveal .slide-number { color: #6b7280; }
+.reveal img { max-height: 460px; margin: 0.4em auto; }
+.reveal .source { font-size: 0.5em; color: #6b7280; }
+.reveal strong { color: #0f766e; }
+.reveal section.title-slide h1 { font-size: 1.6em; }

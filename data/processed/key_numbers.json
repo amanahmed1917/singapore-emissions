@@ -1,0 +1,157 @@
+{
+  "sg_co2_1990": 45.71199417114258,
+  "sg_co2_2025": 54.14375686645508,
+  "sg_co2_change_1990_2025_pct": 18.445405518176592,
+  "sg_co2_1990s_min": 43.02622604370117,
+  "sg_co2_1990s_min_year": 1995,
+  "sg_co2_1990s_max": 62.14885330200195,
+  "sg_co2_1990s_max_year": 1994,
+  "sg_gdp_multiple_1990_2022": 6.686415721132019,
+  "sg_pop_multiple_1990_2022": 1.8587646438190903,
+  "sg_co2_change_1990_2022_pct": 10.2555301726386,
+  "co2_multiple_1990_2025": {
+    "Singapore": 1.184454055181766,
+    "Malaysia": 5.604930039476433,
+    "Indonesia": 5.221790900356117,
+    "Thailand": 3.004604652131434,
+    "Vietnam": 17.439038914489256,
+    "Philippines": 4.1046825435234195
+  },
+  "peer_multiple_min": 3.004604652131434,
+  "peer_multiple_max": 17.439038914489256,
+  "per_person_1990": {
+    "Singapore": 15.038854598999023,
+    "Malaysia": 3.065563440322876,
+    "Indonesia": 0.8576494455337524,
+    "Thailand": 1.559381127357483,
+    "Vietnam": 0.3280003070831299,
+    "Philippines": 0.6558778882026672
+  },
+  "per_person_2025": {
+    "Singapore": 9.222631454467773,
+    "Malaysia": 8.516757011413574,
+    "Indonesia": 2.87624192237854,
+    "Thailand": 3.5809450149536133,
+    "Vietnam": 3.6879143714904785,
+    "Philippines": 1.4489245414733887
+  },
+  "sg_per_person_change_1990_2025_pct": -38.674641783679284,
+  "per_person_rank_2025": [
+    "Singapore",
+    "Malaysia",
+    "Vietnam",
+    "Thailand",
+    "Indonesia",
+    "Philippines"
+  ],
+  "malaysia_per_person_multiple_1990_2025": 2.7782028254214044,
+  "per_gdp_1990": {
+    "Singapore": 0.6618636846542358,
+    "Malaysia": 0.38178595900535583,
+    "Indonesia": 0.21902421116828918,
+    "Thailand": 0.20940162241458893,
+    "Vietnam": 0.19542954862117767,
+    "Philippines": 0.18086117506027222
+  },
+  "per_gdp_2022": {
+    "Singapore": 0.1091378927230835,
+    "Malaysia": 0.3244216740131378,
+    "Indonesia": 0.21478134393692017,
+    "Thailand": 0.23766693472862244,
+    "Vietnam": 0.3878234624862671,
+    "Philippines": 0.14729510247707367
+  },
+  "sg_per_gdp_change_1990_2022_pct": -83.51051806383694,
+  "per_gdp_rank_1990_high_to_low": [
+    "Singapore",
+    "Malaysia",
+    "Indonesia",
+    "Thailand",
+    "Vietnam",
+    "Philippines"
+  ],
+  "per_gdp_rank_2022_high_to_low": [
+    "Vietnam",
+    "Malaysia",
+    "Thailand",
+    "Indonesia",
+    "Philippines",
+    "Singapore"
+  ],
+  "sg_fuel_share_1990": {
+    "coal": 0.16833656052782558,
+    "oil": 99.83166327648256,
+    "gas": 0.0,
+    "other": 1.6298962082094614e-07
+  },
+  "sg_fuel_share_2025": {
+    "coal": 3.3652798813481786,
+    "oil": 56.446958215476826,
+    "gas": 40.18656548955889,
+    "other": 0.0011964136161011045
+  },
+  "sg_fuel_mt_2025": {
+    "coal_co2": 1.8220889568328857,
+    "oil_co2": 30.562503814697266,
+    "gas_co2": 21.758516311645508,
+    "other": 0.0006477832794189453
+  },
+  "fuel_share_2025_by_country": {
+    "Singapore": {
+      "coal": 3.3652798813481786,
+      "oil": 56.446958215476826,
+      "gas": 40.18656548955889,
+      "other": 0.0011964136161011045
+    },
+    "Malaysia": {
+      "coal": 30.870813455266422,
+      "oil": 30.71613378458176,
+      "gas": 34.734478724305916,
+      "other": 3.678574035845905
+    },
+    "Indonesia": {
+      "coal": 56.3166000305843,
+      "oil": 28.40335314677706,
+      "gas": 11.274585803020061,
+      "other": 4.0054610196185845
+    },
+    "Thailand": {
+      "coal": 22.71702235056469,
+      "oil": 40.78991442548606,
+      "gas": 30.632266265773623,
+      "other": 5.860796958175629
+    },
+    "Vietnam": {
+      "coal": 57.79061981556367,
+      "oil": 23.473741039978634,
+      "gas": 3.1757916445161336,
+      "other": 15.559847499941561
+    },
+    "Philippines": {
+      "coal": 51.23008671284883,
+      "oil": 36.04981051797045,
+      "gas": 6.497895435640945,
+      "other": 6.222207333539771
+    }
+  },
+  "prod_per_person_2024": {
+    "Singapore": 9.209012985229492,
+    "Malaysia": 8.44186782836914,
+    "Indonesia": 2.7934818267822266,
+    "Thailand": 3.6864218711853027,
+    "Vietnam": 3.539551019668579,
+    "Philippines": 1.5067330598831177
+  },
+  "cons_per_person_2024": {
+    "Singapore": 32.303367614746094,
+    "Malaysia": 8.214437484741211,
+    "Indonesia": 2.683210849761963,
+    "Thailand": 4.300294876098633,
+    "Vietnam": 2.4977502822875977,
+    "Philippines": 1.986615538597107
+  },
+  "sg_consumption_to_production_ratio_2024": 3.507799116643452,
+  "peer_max_ratio_between_measures_2024": 1.4170956339265566,
+  "sg_co2_production_mt_2024": 53.71052932739258,
+  "sg_co2_consumption_mt_2024": 188.40574645996094
+}

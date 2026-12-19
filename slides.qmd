@@ -1,11 +1,76 @@
 ---
 title: "Singapore's emissions story in 8 charts"
+subtitle: "Singapore versus five ASEAN peers, 1990 to 2025"
+author: "Aman Ahmed"
+date: "2026-12-19"
 format:
   revealjs:
     theme: simple
+    css: slides.css
     slide-number: true
+    transition: none
+    width: 1280
+    height: 720
+    footer: "Source: Our World in Data (legacy CO2 CSV, accessed 2026-12-19), built on the Global Carbon Budget 2026"
 ---
 
-## Title slide placeholder
+## Executive summary
 
-*Slides to be written after the storyline is agreed.*
+**Singapore's economy grew 6.7× from 1990 to 2022. Its CO2 emissions rose only 10%.**
+
+- Per person: **down 39%** (15.0 to 9.2 tonnes, 1990 to 2025)
+- Per dollar of GDP: **down 84%**, from the highest of six ASEAN economies to the lowest (1990 to 2022)
+- But Singapore is still **highest per person**, and its imported footprint is **3.5× larger** than its territorial figure
+
+::: {.notes}
+Per-GDP figures end in 2022 because GDP data stops there. Territorial (production-based) CO2 unless stated.
+:::
+
+## Finding 1: the economy grew far faster than emissions
+
+![Singapore's GDP, population and CO2 indexed to 1990 = 100. In 2022 GDP is 669, population 186, CO2 110.](figures/fig2_decoupling.png){fig-align="center"}
+
+::: {.notes}
+GDP ×6.7, population ×1.9, CO2 +10% between 1990 and 2022. Chart ends in 2022 because GDP data ends there.
+:::
+
+## Finding 2: per dollar of GDP, Singapore went from highest to lowest
+
+![CO2 per dollar of GDP, 1990 to 2022. Singapore falls from 0.66 to 0.11 kg per international-dollar, the lowest of six.](figures/fig5_per_gdp.png){fig-align="center"}
+
+::: {.notes}
+Country-level, purchasing-power-adjusted (international-$ at 2011 prices). Not a company-level benchmark.
+:::
+
+## Finding 3: peers still run on coal, Singapore does not
+
+![Share of 2025 CO2 by fuel. Coal is 58% in Vietnam, 56% in Indonesia, 51% in the Philippines and 3% in Singapore.](figures/fig7_fuel_mix_by_country.png){fig-align="center"}
+
+::: {.notes}
+This is CO2 by fuel, not the energy mix: the dataset has no energy-share-by-source columns. Singapore moved from 99.8% oil in 1990 to 56% oil, 40% gas in 2025.
+:::
+
+## What this means for Singapore companies
+
+1. **Measure beyond your own gates.** Imported emissions make Singapore's footprint 3.5× its territorial figure, so scope 3 is where the gap is.
+2. **Aim efficiency and fuel-switching at oil and gas.** They are 56% and 40% of domestic CO2; coal is only 3%.
+3. **Check the carbon intensity of regional suppliers and markets.** Coal is about half or more of CO2 in Indonesia, Vietnam and the Philippines.
+
+::: {.source}
+These are our judgements from the charts, not tested by the data.
+:::
+
+## Limitations
+
+![Production-based versus consumption-based CO2 per person, 2024. Singapore 9.2 versus 32.3 tonnes; peers within 1.5× on both measures.](figures/fig8_production_vs_consumption.png){fig-align="center" height=340}
+
+- Per-GDP charts end in **2022**; consumption-based estimates are modelled and end in **2024**
+- Singapore's 1990s series is volatile (43 to 62 Mt), so "change since 1990" depends on the baseline year
+
+## Appendix: method and sources
+
+- **Data:** OWID CO2 dataset (legacy CSV, CC BY 4.0): Global Carbon Budget 2026; Maddison Project Database 2023
+- **Scope:** Singapore, Malaysia, Indonesia, Thailand, Vietnam, Philippines; 1990 onwards; territorial CO2 (excludes international aviation and shipping)
+- **Method:** `analysis.py` checks the raw file, computes every number and draws all charts; nothing is typed in by hand
+- **Caveats:** GDP is country-level and PPP-adjusted; CO2 by fuel is not an energy mix; OWID's repository was archived on 2026-12-15, so the data will not update
+- Code, report and data: github.com/amanahmed1917/singapore-emissions

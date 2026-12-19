@@ -2,8 +2,13 @@
 title: "Singapore's emissions story in 8 charts"
 ---
 
-How has Singapore's emissions profile changed since 1990, and how does it
-compare with ASEAN peers per person and per dollar of GDP?
+**How has Singapore's emissions profile changed since 1990, and how does it compare with ASEAN peers per person and per dollar of GDP?**
 
-- [Read the report](report.qmd)
-- [View the slides](slides.qmd)
+Singapore's economy grew 6.7× between 1990 and 2022 while its CO2 emissions rose only 10%. Per dollar of GDP it went from the highest of six ASEAN economies to the lowest. It is still the highest per person, and counting imported emissions its footprint is 3.5× its territorial figure.
+
+- [Read the report](report.qmd): eight charts, three takeaways and what they mean for Singapore companies
+- [View the slides](slides.qmd): the same story in 8 slides
+
+![Singapore's economy grew 6.7 times between 1990 and 2022, while its CO2 emissions rose only 10%.](figures/fig2_decoupling.png){width=80% fig-alt="Line chart indexed to 1990 = 100: GDP reaches 669, population 186 and CO2 emissions 110 by 2022."}
+
+*Data: Our World in Data CO2 dataset (CC BY 4.0), built on the Global Carbon Budget 2026 and the Maddison Project Database 2023. Code and sources are in the [GitHub repository](https://github.com/amanahmed1917/singapore-emissions).*
