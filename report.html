@@ -303,8 +303,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="limitations" class="level2">
 <h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
 <ul>
-<li><strong>Per-GDP charts end in 2022.</strong> GDP data stops there, so figures 2 and 5 do too. Other charts run to 2025.</li>
-<li><strong>Territorial versus consumption-based.</strong> Main charts use territorial CO2, which excludes imported emissions and international aviation and shipping. Singapore is a major port and aviation hub, so its territorial figure understates activity based in Singapore. Consumption-based data (figure 8) are model estimates that end in 2024.</li>
+<li><strong>Per-GDP charts end in 2022.</strong> GDP data stops there, so charts 2 and 5 do too. Other charts run to 2025.</li>
+<li><strong>Territorial versus consumption-based.</strong> Main charts use territorial CO2, which excludes imported emissions and international aviation and shipping. Singapore is a major port and aviation hub, so its territorial figure understates activity based in Singapore. Consumption-based data (chart 8) are model estimates that end in 2024.</li>
 <li><strong>Volatile 1990s.</strong> Singapore’s series moves between 43 and 62 million tonnes in the 1990s, so percentage changes from 1990 are sensitive to the baseline year.</li>
 <li><strong>GDP is country-level and PPP-adjusted.</strong> “Per dollar of GDP” means international dollars at 2011 prices, not Singapore dollars and not company revenue. Country-level intensity should not be read as a company-level benchmark.</li>
 <li><strong>CO2 by fuel is not the energy mix.</strong> The dataset has no energy-share-by-source columns.</li>
@@ -397,7 +397,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/amanahmed1917\.github\.io\/singapore-emissions\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
