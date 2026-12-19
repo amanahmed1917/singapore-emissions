@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - report.qmd
+    - slides.qmd
+
+website:
+  title: "Singapore's emissions story"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: report.qmd
+        text: Report
+      - href: slides.qmd
+        text: Slides
+
+format:
+  html:
+    theme: cosmo
+    toc: true

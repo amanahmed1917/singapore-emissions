@@ -1,0 +1,11 @@
+---
+title: "Singapore's emissions story in 8 charts"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+---
+
+## Title slide placeholder
+
+*Slides to be written after the storyline is agreed.*

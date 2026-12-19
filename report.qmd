@@ -1,0 +1,30 @@
+---
+title: "Singapore's emissions story in 8 charts"
+format:
+  html:
+    toc: true
+---
+
+## Summary
+
+*To be written after the storyline is agreed.*
+
+## Data and method
+
+*Source, coverage and definitions. See `data/SOURCES.md`.*
+
+## Findings
+
+*Eight charts, one message each.*
+
+## Takeaways
+
+*Three takeaways.*
+
+## What this means for Singapore companies
+
+*To be written.*
+
+## Limitations
+
+*To be written.*
