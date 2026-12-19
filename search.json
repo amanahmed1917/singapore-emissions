@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "slides.html#executive-summary",
+    "href": "slides.html#executive-summary",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Executive summary",
+    "text": "Executive summary\nSingapore’s economy grew 6.7× from 1990 to 2022. Its CO2 emissions rose only 10%.\n\nPer person: down 39% (15.0 to 9.2 tonnes, 1990 to 2025)\nPer dollar of GDP: down 84%, from the highest of six ASEAN economies to the lowest (1990 to 2022)\nBut Singapore is still highest per person, and its imported footprint is 3.5× larger than its territorial figure\n\n\nPer-GDP figures end in 2022 because GDP data stops there. Territorial (production-based) CO2 unless stated."
+  },
+  {
+    "objectID": "slides.html#finding-1-the-economy-grew-far-faster-than-emissions",
+    "href": "slides.html#finding-1-the-economy-grew-far-faster-than-emissions",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Finding 1: the economy grew far faster than emissions",
+    "text": "Finding 1: the economy grew far faster than emissions\n\nSingapore’s GDP, population and CO2 indexed to 1990 = 100. In 2022 GDP is 669, population 186, CO2 110.\nGDP ×6.7, population ×1.9, CO2 +10% between 1990 and 2022. Chart ends in 2022 because GDP data ends there."
+  },
+  {
+    "objectID": "slides.html#finding-2-per-dollar-of-gdp-singapore-went-from-highest-to-lowest",
+    "href": "slides.html#finding-2-per-dollar-of-gdp-singapore-went-from-highest-to-lowest",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Finding 2: per dollar of GDP, Singapore went from highest to lowest",
+    "text": "Finding 2: per dollar of GDP, Singapore went from highest to lowest\n\nCO2 per dollar of GDP, 1990 to 2022. Singapore falls from 0.66 to 0.11 kg per international-dollar, the lowest of six.\nCountry-level, purchasing-power-adjusted (international-$ at 2011 prices). Not a company-level benchmark."
+  },
+  {
+    "objectID": "slides.html#finding-3-peers-still-run-on-coal-singapore-does-not",
+    "href": "slides.html#finding-3-peers-still-run-on-coal-singapore-does-not",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Finding 3: peers still run on coal, Singapore does not",
+    "text": "Finding 3: peers still run on coal, Singapore does not\n\nShare of 2025 CO2 by fuel. Coal is 58% in Vietnam, 56% in Indonesia, 51% in the Philippines and 3% in Singapore.\nThis is CO2 by fuel, not the energy mix: the dataset has no energy-share-by-source columns. Singapore moved from 99.8% oil in 1990 to 56% oil, 40% gas in 2025."
+  },
+  {
+    "objectID": "slides.html#what-this-means-for-singapore-companies",
+    "href": "slides.html#what-this-means-for-singapore-companies",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "What this means for Singapore companies",
+    "text": "What this means for Singapore companies\n\nMeasure beyond your own gates. Imported emissions make Singapore’s footprint 3.5× its territorial figure, so scope 3 is where the gap is.\nAim efficiency and fuel-switching at oil and gas. They are 56% and 40% of domestic CO2; coal is only 3%.\nCheck the carbon intensity of regional suppliers and markets. Coal is about half or more of CO2 in Indonesia, Vietnam and the Philippines.\n\n\nThese are our judgements from the charts, not tested by the data."
+  },
+  {
+    "objectID": "slides.html#limitations",
+    "href": "slides.html#limitations",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Limitations",
+    "text": "Limitations\n\n\n\nProduction-based versus consumption-based CO2 per person, 2024. Singapore 9.2 versus 32.3 tonnes; peers within 1.5× on both measures.\n\n\n\nPer-GDP charts end in 2022; consumption-based estimates are modelled and end in 2024\nSingapore’s 1990s series is volatile (43 to 62 Mt), so “change since 1990” depends on the baseline year"
+  },
+  {
+    "objectID": "slides.html#appendix-method-and-sources",
+    "href": "slides.html#appendix-method-and-sources",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Appendix: method and sources",
+    "text": "Appendix: method and sources\n\nData: OWID CO2 dataset (legacy CSV, CC BY 4.0): Global Carbon Budget 2026; Maddison Project Database 2023\nScope: Singapore, Malaysia, Indonesia, Thailand, Vietnam, Philippines; 1990 onwards; territorial CO2 (excludes international aviation and shipping)\nMethod: analysis.py checks the raw file, computes every number and draws all charts; nothing is typed in by hand\nCaveats: GDP is country-level and PPP-adjusted; CO2 by fuel is not an energy mix; OWID’s repository was archived on 2026-12-15, so the data will not update\nCode, report and data: github.com/amanahmed1917/singapore-emissions"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "",
+    "text": "How has Singapore’s emissions profile changed since 1990, and how does it compare with ASEAN peers per person and per dollar of GDP?\nSingapore’s economy grew 6.7× between 1990 and 2022 while its CO2 emissions rose only 10%. Per dollar of GDP it went from the highest of six ASEAN economies to the lowest. It is still the highest per person, and counting imported emissions its footprint is 3.5× its territorial figure.\n\nRead the report: eight charts, three takeaways and what they mean for Singapore companies\nView the slides: the same story in 8 slides\n\n\n\n\nSingapore’s economy grew 6.7 times between 1990 and 2022, while its CO2 emissions rose only 10%.\n\n\nData: Our World in Data CO2 dataset (CC BY 4.0), built on the Global Carbon Budget 2026 and the Maddison Project Database 2023. Code and sources are in the GitHub repository."
+  },
+  {
+    "objectID": "report.html",
+    "href": "report.html",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "",
+    "text": "Singapore’s economy grew 6.7 times between 1990 and 2022, yet its territorial CO2 emissions rose by only 10%. Per person, emissions fell 39% between 1990 and 2025, and per dollar of GDP they fell 84% (1990 to 2022), taking Singapore from the highest of six ASEAN economies to the lowest on that measure.\nThree takeaways:\n\nSingapore decoupled growth from emissions. Total emissions in 2025 were 18% above 1990 (1.2×), while its five peers grew 3× to 17×.\nIt is still the highest emitter per person among the six, but the gap is closing. Singapore emitted 9.2 tonnes per person in 2025, against 8.5 for Malaysia, whose figure is 2.8× its 1990 level.\nThe fuel mix is cleaner than its peers’, but the territorial number hides a large imported footprint. Coal supplies 3% of Singapore’s CO2 against 51% to 58% in Indonesia, Vietnam and the Philippines. Counting emissions embedded in imports, Singapore’s 2024 footprint is 32 tonnes per person, 3.5× its territorial figure."
+  },
+  {
+    "objectID": "report.html#executive-summary",
+    "href": "report.html#executive-summary",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "",
+    "text": "Singapore’s economy grew 6.7 times between 1990 and 2022, yet its territorial CO2 emissions rose by only 10%. Per person, emissions fell 39% between 1990 and 2025, and per dollar of GDP they fell 84% (1990 to 2022), taking Singapore from the highest of six ASEAN economies to the lowest on that measure.\nThree takeaways:\n\nSingapore decoupled growth from emissions. Total emissions in 2025 were 18% above 1990 (1.2×), while its five peers grew 3× to 17×.\nIt is still the highest emitter per person among the six, but the gap is closing. Singapore emitted 9.2 tonnes per person in 2025, against 8.5 for Malaysia, whose figure is 2.8× its 1990 level.\nThe fuel mix is cleaner than its peers’, but the territorial number hides a large imported footprint. Coal supplies 3% of Singapore’s CO2 against 51% to 58% in Indonesia, Vietnam and the Philippines. Counting emissions embedded in imports, Singapore’s 2024 footprint is 32 tonnes per person, 3.5× its territorial figure."
+  },
+  {
+    "objectID": "report.html#background",
+    "href": "report.html#background",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Background",
+    "text": "Background\nSingapore is a small, densely populated, trade-dependent city-state, so its emissions story differs from its larger neighbours. This report asks one question: how has Singapore’s emissions profile changed since 1990, and how does it compare with ASEAN peers per person and per dollar of GDP?\nThe peers are Malaysia, Indonesia, Thailand, Vietnam and the Philippines. They are not like-for-like with Singapore (size, income and industry differ), so the charts show direction and rank rather than a league table of effort."
+  },
+  {
+    "objectID": "report.html#approach",
+    "href": "report.html#approach",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Approach",
+    "text": "Approach\n\nData: Our World in Data (OWID) CO2 and greenhouse gas emissions dataset, legacy CSV, accessed 2026-12-19. It is built mainly on the Global Carbon Budget 2026 (emissions) and the Maddison Project Database 2023 (GDP). Licence: CC BY 4.0. Details are in data/SOURCES.md.\nScope: six countries, 1990 onwards. All main series are territorial (production-based) CO2 from fossil fuels and industry, excluding land-use change, international aviation and shipping.\nMeasures: total CO2 (million tonnes), CO2 per person (tonnes), CO2 per dollar of GDP (kg per international-dollar at 2011 prices) and CO2 by fuel (coal, oil, gas, other).\nReproducibility: analysis.py reads the untouched raw file, runs consistency checks, computes every number quoted here (saved in data/processed/key_numbers.json) and draws the eight charts."
+  },
+  {
+    "objectID": "report.html#findings",
+    "href": "report.html#findings",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Findings",
+    "text": "Findings\nThe eight charts are shown in pairs. Each chart’s title states its message, and its source line sits underneath. Click a chart to enlarge it.\n\n\n\n\n\n\nChart 1\n\n\n\n\n\n\n\nChart 2\n\n\n\n\n\nCharts 1 and 2: the economy grew far faster than emissions. Singapore’s emissions swung between 43 and 62 million tonnes in the 1990s, fell to about 38 million tonnes in 2000 and have drifted up since, ending 18% above 1990. The dataset records these swings but not their cause, so we do not explain them. By 2022, GDP was 6.7× its 1990 level and population 1.9×, but emissions only 1.10×. GDP data ends in 2022, so chart 2 does as well.\n\n\n\n\n\n\nChart 3\n\n\n\n\n\n\n\nChart 4\n\n\n\n\n\nCharts 3 and 4: peers grew many times faster, but Singapore is still highest per person. Each peer’s total grew 3× to 17×. Part of that is a low starting point: Vietnam emitted 0.3 tonnes per person in 1990. Singapore’s per-person emissions fell 39% (15.0 to 9.2 tonnes) but still rank first in 2025, ahead of Malaysia (8.5, which is 2.8× its 1990 level), Vietnam (3.7), Thailand (3.6), Indonesia (2.9) and the Philippines (1.4).\n\n\n\n\n\n\nChart 5\n\n\n\n\n\n\n\nChart 6\n\n\n\n\n\nCharts 5 and 6: per dollar of GDP Singapore went from highest to lowest, as its fuel mix shifted from oil to gas. In 1990 Singapore emitted 0.66 kg of CO2 per international-dollar of GDP, the highest of the six. By 2022 it emitted 0.11 kg, the lowest; peers range from 0.15 (Philippines) to 0.39 (Vietnam). Over the same period oil fell from 99.8% of Singapore’s CO2 (1990) to 56% (2025), gas rose from zero to 40% and coal reached 3%. The fuel charts show CO2 by fuel, not the energy mix: the dataset has no energy-share-by-source columns.\n\n\n\n\n\n\nChart 7\n\n\n\n\n\n\n\nChart 8\n\n\n\n\n\nCharts 7 and 8: peers rely on coal, and imports change only Singapore’s picture. Coal supplies 56% to 58% of CO2 in Indonesia and Vietnam and 51% in the Philippines, against 3% in Singapore; Thailand (23%) and Malaysia (31%) sit in between. Consumption-based figures add emissions embedded in imported goods and remove those in exports. For Singapore the 2024 footprint rises from 9.2 to 32.3 tonnes per person (3.5×; 53.7 to 188.4 million tonnes in total). For each peer the two measures differ by less than 1.5×. These consumption-based figures are modelled estimates and carry more uncertainty than territorial ones."
+  },
+  {
+    "objectID": "report.html#what-this-means-for-singapore-companies",
+    "href": "report.html#what-this-means-for-singapore-companies",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "What this means for Singapore companies",
+    "text": "What this means for Singapore companies\nThese recommendations are our judgement, drawn from the charts. The data does not test them.\n\nMeasure beyond your own gates. Singapore’s territorial emissions understate what its economy consumes. Companies that report only operational emissions miss the largest part of the national footprint, so tracking and disclosing value-chain (scope 3) emissions is where the biggest gap is.\nAim efficiency and fuel-switching at where domestic emissions are. In 2025, 56% of Singapore’s CO2 came from oil and 40% from gas, with coal at 3%. There is little coal to phase out, so gains lie in using oil and gas more efficiently.\nLook at the carbon intensity of regional suppliers and markets. Coal supplies roughly half or more of CO2 in Indonesia, Vietnam and the Philippines, and Vietnam and Malaysia have the highest emissions per dollar of GDP. Sourcing and expansion decisions in the region carry different carbon exposure."
+  },
+  {
+    "objectID": "report.html#limitations",
+    "href": "report.html#limitations",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Limitations",
+    "text": "Limitations\n\nPer-GDP charts end in 2022. GDP data stops there, so figures 2 and 5 do too. Other charts run to 2025.\nTerritorial versus consumption-based. Main charts use territorial CO2, which excludes imported emissions and international aviation and shipping. Singapore is a major port and aviation hub, so its territorial figure understates activity based in Singapore. Consumption-based data (figure 8) are model estimates that end in 2024.\nVolatile 1990s. Singapore’s series moves between 43 and 62 million tonnes in the 1990s, so percentage changes from 1990 are sensitive to the baseline year.\nGDP is country-level and PPP-adjusted. “Per dollar of GDP” means international dollars at 2011 prices, not Singapore dollars and not company revenue. Country-level intensity should not be read as a company-level benchmark.\nCO2 by fuel is not the energy mix. The dataset has no energy-share-by-source columns.\nSource status. The OWID co2-data repository was archived on 2026-12-15, with its last data update on 2026-11-10. This analysis uses that final legacy CSV, so results will not update.\nPeers differ. The five peers differ from Singapore in size, income and industry, so comparisons show direction rather than relative performance."
+  },
+  {
+    "objectID": "report.html#appendix-sources-and-reproducibility",
+    "href": "report.html#appendix-sources-and-reproducibility",
+    "title": "Singapore’s emissions story in 8 charts",
+    "section": "Appendix: sources and reproducibility",
+    "text": "Appendix: sources and reproducibility\n\nOur World in Data, CO2 and greenhouse gas emissions dataset (legacy CSV), CC BY 4.0. Underlying data: Global Carbon Budget 2026; Bolt and van Zanden, Maddison Project Database 2023; population from various sources (OWID 2024).\nRaw files are in data/raw/ and never edited. Run python analysis.py to regenerate figures/ and data/processed/.\nEvery number in this report is computed in analysis.py and saved in data/processed/key_numbers.json."
+  }
+]
